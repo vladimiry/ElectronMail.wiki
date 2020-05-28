@@ -41,12 +41,3 @@ If you prefer using GNOME Keyring just make sure it's installed (a reboot might 
 If you still experience the issue with enabling the auto-login into the app feature on Linux consider placing a new issue [here](https://github.com/vladimiry/ElectronMail/issues/new) but first please search through the existing issues.
 
 </details>
-
-<details><summary>The app gets crashed immediately after start on Windows 10 with the "A JavaScript error occurred in the main process .../sodium.node/..."-like error message</summary>
-
-```
-```
-
-The `Universal C Runtime (CRT)` component normally comes with Windows 10 preinstalled. If it's not, make sure you have it installed on the system (system reboot might be needed). If the app still gets crashed with the same error install the `Visual C Redistributable for Visual Studio 2015` component from the MS site. See details in [#294](https://github.com/vladimiry/ElectronMail/issues/294) and [#201](https://github.com/vladimiry/ElectronMail/issues/201).
-
-</details>
