@@ -41,3 +41,11 @@ If you prefer using GNOME Keyring just make sure it's installed (a reboot might 
 If you still experience the issue with enabling the auto-login into the app feature on Linux consider placing a new issue [here](https://github.com/vladimiry/ElectronMail/issues/new) but first please search through the existing issues.
 
 </details>
+
+<details><summary>When I run the Flatpak-based Linux package, the app only sees the "downloads" folder in the file/folder selection dialog. Why is it so?</summary>
+
+```
+```
+The Flatpak container is by design configured in the way so the app sees only the "downloads" folder in the file/folder selection dialog. This is a security measure. See the respective code-line [here](https://github.com/flathub/com.github.vladimiry.ElectronMail/blob/be51b1b327789719efbb690813f7523590d3fabf/com.github.vladimiry.ElectronMail.json#L15) if interested.
+
+</details>
