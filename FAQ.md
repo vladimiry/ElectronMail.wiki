@@ -26,6 +26,14 @@ If you want to backup the app data these are only files you need to take care of
 
 </details>
 
+<details><summary>How do I make specific email accounts connect to the email provider via the Tor (The Onion Router)?</summary>
+
+```
+```
+
+This can be easily achieved for all, or for the specific email accounts since the app supports per-account the proxy configuration. See details in [this](https://github.com/vladimiry/ElectronMail/issues/113#issuecomment-529130116) message (screenshot attached to the message).
+</details>
+
 <details><summary>Why automatic login into the app doesn't work on Linux ("Keep me signed in" checkbox is disabled on the login form)?</summary>
 
 ```
