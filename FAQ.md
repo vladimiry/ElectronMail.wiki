@@ -38,7 +38,7 @@ If you go with KeePassXC here is how to enable the Secret Service support:
 
 If you prefer using GNOME Keyring just make sure it's installed (a reboot might be needed if you just have installed it). If you run ArchLinux the package name to install is `gnome-keyring`. On Ubuntu, the package is most likely installed by default.
 
-If you still experience the issue with enabling the auto-login into the app feature on Linux consider placing a new issue [here](https://github.com/vladimiry/ElectronMail/issues/new) but first please search through the existing issues.
+If you still experience the issue with enabling the auto-login into the app feature on Linux consider placing a new issue [here](https://github.com/vladimiry/ElectronMail/issues/new) but first please search through the existing issues. For example, you can find some KeePassXC-related information in the [#57](https://github.com/vladimiry/ElectronMail/issues/57) issue.
 
 </details>
 
