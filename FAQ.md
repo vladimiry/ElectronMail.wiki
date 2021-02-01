@@ -2,12 +2,12 @@
 
 ```
 ```
-The <code>local store</code> feature enables storing the email messages in the encrypted local database, so you could view the messages offline, perform a full-text search against them and export them to EML files.
+The <code>local store</code> feature enables storing the email messages in the encrypted local database, so you could view the messages offline, perform a full-text search against them and export them to EML files. See [#32](https://github.com/vladimiry/ElectronMail/issues/32) for details.
 
 See the following images for details:
-![How to enable the local store feature](https://user-images.githubusercontent.com/1560781/51189497-382a6c00-18f1-11e9-9b9a-baa63f0c0ff4.gif)
-
 ![local-store](https://user-images.githubusercontent.com/1560781/64875723-5601c980-d656-11e9-9a64-c54374874394.png)
+
+![How to enable the local store feature](https://user-images.githubusercontent.com/1560781/51189497-382a6c00-18f1-11e9-9b9a-baa63f0c0ff4.gif)
 
 </details>
 
