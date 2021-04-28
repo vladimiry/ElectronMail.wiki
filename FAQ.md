@@ -57,3 +57,14 @@ If you still experience the issue with enabling the auto-login into the app feat
 The Flatpak container is by design configured in the way so the app sees only the "downloads" folder in the file/folder selection dialog. This is a security measure. See the respective code-line [here](https://github.com/flathub/com.github.vladimiry.ElectronMail/blob/be51b1b327789719efbb690813f7523590d3fabf/com.github.vladimiry.ElectronMail.json#L15) if interested.
 
 </details>
+
+
+<details><summary>Why the app doesn't connect to the account anymore via the custom proxy enabled for this specific account?</summary>
+
+```
+```
+The action that might help is removing everything from the [settings folder](https://github.com/vladimiry/ElectronMail/blob/master/images/open-settings-folder.jpg) except for the files listed in the `What are the data/config files the app produces?` question (see the related point in the [FAQ](https://github.com/vladimiry/ElectronMail/wiki/FAQ/)).
+
+The issue originally reported in [#395](https://github.com/vladimiry/ElectronMail/issues/395).
+
+</details>
