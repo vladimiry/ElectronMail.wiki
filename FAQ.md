@@ -63,7 +63,7 @@ The Flatpak container is by design configured in the way so the app sees only th
 
 ```
 ```
-The action that might help is removing everything from the [settings folder](https://github.com/vladimiry/ElectronMail/blob/master/images/open-settings-folder.jpg) except for the files listed in the `What are the data/config files the app produces?` question (see the related point in the [FAQ](https://github.com/vladimiry/ElectronMail/wiki/FAQ/)).
+The action that might help is removing everything from the [settings folder](https://github.com/vladimiry/ElectronMail/blob/master/images/open-settings-folder.jpg) except for the files listed in the `What are the data/config files the app produces?` question (see the related point in the [FAQ](https://github.com/vladimiry/ElectronMail/wiki/FAQ/)). It's recommended to backup the [settings folder](https://github.com/vladimiry/ElectronMail/blob/master/images/open-settings-folder.jpg) before any manual manipulation with it.
 
 The issue originally reported in [#395](https://github.com/vladimiry/ElectronMail/issues/395).
 
